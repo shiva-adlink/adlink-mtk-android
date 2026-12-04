@@ -13,7 +13,7 @@ You can follow the same steps to build your own customized BSP based on your int
 
 |  Android Version   |      Supported Products                                |
 | :--------- | :----------------------------------------------------------: |
-| Android 16 | [OSM-MTK520] & [MXA-312M](https://github.com/ADLINK/adlink-mtk-android/tree/Android-16) |
+| Android 16 | [OSM-MTK520 & MXA-312M](https://github.com/ADLINK/adlink-mtk-android/tree/Android-16) |
 
 
 # 3. ADLINK Supported Patches
