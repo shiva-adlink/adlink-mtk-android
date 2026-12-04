@@ -7,12 +7,14 @@ You can follow the same steps to build your own customized BSP based on your int
 | Product    |                    Hardware Documentation                    |
 | :--------- | :----------------------------------------------------------: |
 | OSM-MTK520 | [Click here](https://www.adlinktech.com/Products/computer_on_modules/OSM/OSM-MTK520) |
+| MXA-312M   | [Click here](https://www.adlinktech.com.cn/products/industrial_iot_and_cloud_solutions/iotgateway/mxa-312m?lang=en) |
 
 # 2. Supported Android Versions
 
 |  Android Version   |      Supported Products                                |
 | :--------- | :----------------------------------------------------------: |
-| Android 16 | [OSM-MTK520](https://github.com/ADLINK/adlink-mtk-android/tree/Android-16) |
+| Android 16 | [OSM-MTK520] & [MXA-312M](https://github.com/ADLINK/adlink-mtk-android/tree/Android-16) |
+
 
 # 3. ADLINK Supported Patches
 
